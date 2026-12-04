@@ -1,0 +1,18 @@
+Packaging validation
+
+test_detailed_json (test_failover.RoutingTests.test_detailed_json) ... ok
+test_kernel_mismatch_fails (test_failover.RoutingTests.test_kernel_mismatch_fails) ... ok
+test_missing_route (test_failover.RoutingTests.test_missing_route) ... ok
+test_non_best_route (test_failover.RoutingTests.test_non_best_route) ... ok
+test_primary_shutdown (test_failover.RoutingTests.test_primary_shutdown) ... ok
+test_single_path_not_accepted_as_baseline (test_failover.RoutingTests.test_single_path_not_accepted_as_baseline) ... ok
+test_table_json_best_path (test_failover.RoutingTests.test_table_json_best_path) ... ok
+test_wait_requires_both_paths (test_failover.RoutingTests.test_wait_requires_both_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.003s
+
+OK
+
+Python compilation and topology YAML parsing: passed.
+Docker, Containerlab, Azure CLI and Bicep CLI unavailable; live integration and Bicep compilation not run.

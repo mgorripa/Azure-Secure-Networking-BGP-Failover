@@ -1,0 +1,39 @@
+name: azure-ha
+topology:
+  defaults:
+    kind: frr
+    image: quay.io/frrouting/frr:containerlab-10.7.1
+  nodes:
+    edge:
+      startup-config: configs/edge.conf
+      daemons:
+      - bgpd
+      - staticd
+    primary:
+      startup-config: configs/primary.conf
+      daemons:
+      - bgpd
+      - staticd
+    backup:
+      startup-config: configs/backup.conf
+      daemons:
+      - bgpd
+      - staticd
+    cloud:
+      startup-config: configs/cloud.conf
+      daemons:
+      - bgpd
+      - staticd
+  links:
+  - endpoints:
+    - edge:eth1
+    - primary:eth1
+  - endpoints:
+    - edge:eth2
+    - backup:eth1
+  - endpoints:
+    - primary:eth2
+    - cloud:eth1
+  - endpoints:
+    - backup:eth2
+    - cloud:eth2
